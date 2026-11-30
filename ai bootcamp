@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100d"><meta name="description" content="Welcome to 1&Only Café in Bidholi, Dehradun.">
+  <title>1&Only Café — Yours Forever</title><link rel="stylesheet" href="styles.css">
+</head>
+<body class="cover-page">
+  <main class="cover-shell">
+    <div class="cover-ornament ornament-one" aria-hidden="true">✳</div><div class="cover-ornament ornament-two" aria-hidden="true">✦</div>
+    <div class="cover-grain" aria-hidden="true"></div>
+    <a class="wordmark" href="index.html" aria-label="1&Only Café home"><span class="mark-one">1<span>&</span></span><span class="mark-only">ONLY</span><small>yours forever</small></a>
+    <div class="cover-copy"><p class="eyebrow">Coffee · comfort · company</p><h1>A little moment<br><em>that feels like yours.</em></h1><p class="cover-intro">Welcome to 1&Only Café — where warm cups, good food, and unhurried moments meet.</p>
+      <a class="button button-gold" href="welcome.html">Enter the café <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="cover-footer"><span>Besides Walk In Bidholi, opposite to bistro,<br>Bidholi, Dehradun, 248007</span><span class="cover-rule"></span><span>Primary · 8961408208<br>Secondary · 9105111178<br>Landline · 9958657834</span></div>
+    <div class="cover-stamp" aria-hidden="true">BREWED<br>WITH<br>LOVE</div>
+  </main>
+</body></html>
